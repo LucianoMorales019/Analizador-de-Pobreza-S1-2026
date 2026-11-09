@@ -97,10 +97,83 @@ def calcular_estadisticas_columna(df: pd.DataFrame, columna: str) -> dict | None
         return None
 
 
+def obtener_top_aglomerados(df: pd.DataFrame, indicador: str = "Pobreza", ascendente: bool = False, limite: int = 10) -> pd.DataFrame | None:
+    """
+    Retorna los N aglomerados con mayor o menor porcentaje de incidencia
+    para un indicador específico (excluyendo filas de 'Total').
+    
+    - ascendente=False -> Los 10 peores (mayor porcentaje).
+    - ascendente=True  -> Los 10 mejores (menor porcentaje).
+    """
+    if df is None or df.empty:
+        logging.error("Intento de obtener ranking con dataset no cargado o vacío.")
+        print("\n[Error] Debe cargar el dataset antes de obtener el ranking.")
+        return None
+
+    try:
+        # Filtrar solo registros de personas y excluir filas de totales
+        df_filtrado = df[
+            (df["indicador"].str.lower() == indicador.lower()) & 
+            (df["unidad"] == "Personas") & 
+            (df["region"] != "Total") &
+            (~df["area_geografica"].str.contains("Total", case=False, na=False))
+        ]
+
+        if df_filtrado.empty:
+            logging.warning(f"No se encontraron datos para el indicador: {indicador}")
+            print(f"\n[Aviso] No hay registros para el indicador '{indicador}'.")
+            return None
+
+        # Ordenar y seleccionar el Top N
+        top_df = df_filtrado.sort_values(by="incidencia_pct", ascending=ascendente).head(limite)
+        
+        # Seleccionar columnas relevantes para la visualización
+        columnas_visibles = ["area_geografica", "region", "indicador", "incidencia_pct"]
+        resultado = top_df[columnas_visibles]
+        
+        tipo_ranking = "mejores (menor %)" if ascendente else "peores (mayor %)"
+        logging.info(f"Ranking Top {limite} {tipo_ranking} generado para '{indicador}'.")
+        return resultado
+
+    except Exception as e:
+        logging.error(f"Error al generar ranking de aglomerados: {e}")
+        print("\n[Error] Ocurrió un fallo al procesar el ranking.")
+        return None
+
+
+def exportar_df_a_csv(df_filtrado: pd.DataFrame, ruta_salida: str) -> bool:
+    """
+    Exporta un DataFrame filtrado o un ranking procesado a un nuevo archivo CSV.
+    """
+    if df_filtrado is None or df_filtrado.empty:
+        logging.error("Intento de exportar a CSV un DataFrame vacío o nulo.")
+        print("\n[Error] No hay datos para exportar.")
+        return False
+
+    try:
+        df_filtrado.to_csv(ruta_salida, index=False, encoding="utf-8")
+        logging.info(f"Datos exportados correctamente a CSV en: {ruta_salida}")
+        print(f"\n[Éxito] Archivo CSV exportado correctamente en: {ruta_salida}")
+        return True
+    except Exception as e:
+        logging.error(f"Error al exportar a CSV: {e}")
+        print(f"\n[Error] No se pudo guardar el archivo CSV: {e}")
+        return False
+
+
 if __name__ == "__main__":
     print("--- PRUEBAS INTERNAS DE ANALISIS.PY ---")
     df_prueba = cargar_dataset("data/pobreza_indec_1s2026_aglomerados.csv")
 
     if df_prueba is not None:
-        print("Resumen general:", obtener_resumen_general(df_prueba))
-        print("Stats de Incidencia (%):", calcular_estadisticas_columna(df_prueba, "incidencia_pct"))
+        print("\n1. Resumen general:")
+        print(obtener_resumen_general(df_prueba))
+
+        print("\n2. Stats de Incidencia (%):")
+        print(calcular_estadisticas_columna(df_prueba, "incidencia_pct"))
+
+        print("\n3. --- TOP 10 PEORES AGLOMERADOS (MAYOR POBREZA) ---")
+        print(obtener_top_aglomerados(df_prueba, indicador="Pobreza", ascendente=False))
+
+        print("\n4. --- TOP 10 MEJORES AGLOMERADOS (MENOR POBREZA) ---")
+        print(obtener_top_aglomerados(df_prueba, indicador="Pobreza", ascendente=True))
