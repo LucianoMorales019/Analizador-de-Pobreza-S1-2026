@@ -1,0 +1,169 @@
+periodo,region,area_geografica,nivel,indicador,unidad,total_miles,incidencia_pct,coef_variacion_pct
+1S 2026,Total,Total 31 aglomerados urbanos,Total,Pobreza,Hogares,2498,24.4,2.7
+1S 2026,Total,Total 31 aglomerados urbanos,Total,Pobreza,Personas,9729,32.3,2.7
+1S 2026,Total,Total 31 aglomerados urbanos,Total,Indigencia,Hogares,575,5.6,6.1
+1S 2026,Total,Total 31 aglomerados urbanos,Total,Indigencia,Personas,2249,7.5,7.4
+1S 2026,Total,Aglomerados del interior,Total,Pobreza,Hogares,1142,23.8,2.3
+1S 2026,Total,Aglomerados del interior,Total,Pobreza,Personas,4508,32.5,2.4
+1S 2026,Total,Aglomerados del interior,Total,Indigencia,Hogares,234,4.9,5.1
+1S 2026,Total,Aglomerados del interior,Total,Indigencia,Personas,889,6.4,5.9
+1S 2026,Gran Buenos Aires,Gran Buenos Aires,Región,Pobreza,Hogares,1356,24.9,4.5
+1S 2026,Gran Buenos Aires,Gran Buenos Aires,Región,Pobreza,Personas,5221,32.1,4.6
+1S 2026,Gran Buenos Aires,Gran Buenos Aires,Región,Indigencia,Hogares,341,6.2,9.6
+1S 2026,Gran Buenos Aires,Gran Buenos Aires,Región,Indigencia,Personas,1360,8.4,11.5
+1S 2026,Gran Buenos Aires,Ciudad Autónoma de Buenos Aires,Aglomerado,Pobreza,Hogares,112,8.9,15.7
+1S 2026,Gran Buenos Aires,Ciudad Autónoma de Buenos Aires,Aglomerado,Pobreza,Personas,334,11.1,17.2
+1S 2026,Gran Buenos Aires,Ciudad Autónoma de Buenos Aires,Aglomerado,Indigencia,Hogares,21,1.7,26.2
+1S 2026,Gran Buenos Aires,Ciudad Autónoma de Buenos Aires,Aglomerado,Indigencia,Personas,46,1.5,30.5
+1S 2026,Gran Buenos Aires,Partidos del GBA,Aglomerado,Pobreza,Hogares,1244,29.7,4.6
+1S 2026,Gran Buenos Aires,Partidos del GBA,Aglomerado,Pobreza,Personas,4888,36.9,4.7
+1S 2026,Gran Buenos Aires,Partidos del GBA,Aglomerado,Indigencia,Hogares,319,7.6,10.0
+1S 2026,Gran Buenos Aires,Partidos del GBA,Aglomerado,Indigencia,Personas,1314,9.9,11.7
+1S 2026,Cuyo,Cuyo,Región,Pobreza,Hogares,166,27.3,5.3
+1S 2026,Cuyo,Cuyo,Región,Pobreza,Personas,694,36.7,5.1
+1S 2026,Cuyo,Cuyo,Región,Indigencia,Hogares,24,4.0,14.6
+1S 2026,Cuyo,Cuyo,Región,Indigencia,Personas,95,5.0,16.1
+1S 2026,Cuyo,Gran Mendoza,Aglomerado,Pobreza,Hogares,96,27.4,7.6
+1S 2026,Cuyo,Gran Mendoza,Aglomerado,Pobreza,Personas,395,36.9,7.4
+1S 2026,Cuyo,Gran Mendoza,Aglomerado,Indigencia,Hogares,19,5.4,17.6
+1S 2026,Cuyo,Gran Mendoza,Aglomerado,Indigencia,Personas,78,7.3,18.9
+1S 2026,Cuyo,Gran San Juan,Aglomerado,Pobreza,Hogares,46,27.4,9.3
+1S 2026,Cuyo,Gran San Juan,Aglomerado,Pobreza,Personas,207,36.8,8.7
+1S 2026,Cuyo,Gran San Juan,Aglomerado,Indigencia,Hogares,2,1.4,37.6
+1S 2026,Cuyo,Gran San Juan,Aglomerado,Indigencia,Personas,9,1.6,39.1
+1S 2026,Cuyo,Gran San Luis,Aglomerado,Pobreza,Hogares,23,26.9,8.8
+1S 2026,Cuyo,Gran San Luis,Aglomerado,Pobreza,Personas,91,35.7,8.7
+1S 2026,Cuyo,Gran San Luis,Aglomerado,Indigencia,Hogares,3,2.9,18.9
+1S 2026,Cuyo,Gran San Luis,Aglomerado,Indigencia,Personas,8,3.1,21.0
+1S 2026,Noreste,Noreste,Región,Pobreza,Hogares,155,31.9,6.1
+1S 2026,Noreste,Noreste,Región,Pobreza,Personas,619,41.5,5.8
+1S 2026,Noreste,Noreste,Región,Indigencia,Hogares,40,8.3,13.2
+1S 2026,Noreste,Noreste,Región,Indigencia,Personas,157,10.5,13.7
+1S 2026,Noreste,Corrientes,Aglomerado,Pobreza,Hogares,39,29.5,10.5
+1S 2026,Noreste,Corrientes,Aglomerado,Pobreza,Personas,163,41.0,10.4
+1S 2026,Noreste,Corrientes,Aglomerado,Indigencia,Hogares,9,6.9,19.8
+1S 2026,Noreste,Corrientes,Aglomerado,Indigencia,Personas,34,8.6,26.9
+1S 2026,Noreste,Formosa,Aglomerado,Pobreza,Hogares,20,24.4,9.9
+1S 2026,Noreste,Formosa,Aglomerado,Pobreza,Personas,80,29.9,9.7
+1S 2026,Noreste,Formosa,Aglomerado,Indigencia,Hogares,3,4.1,32.4
+1S 2026,Noreste,Formosa,Aglomerado,Indigencia,Personas,16,5.9,41.9
+1S 2026,Noreste,Gran Resistencia,Aglomerado,Pobreza,Hogares,55,40.3,11.4
+1S 2026,Noreste,Gran Resistencia,Aglomerado,Pobreza,Personas,209,48.6,10.8
+1S 2026,Noreste,Gran Resistencia,Aglomerado,Indigencia,Hogares,19,14.2,21.2
+1S 2026,Noreste,Gran Resistencia,Aglomerado,Indigencia,Personas,74,17.3,21.6
+1S 2026,Noreste,Posadas,Aglomerado,Pobreza,Hogares,42,30.2,12.9
+1S 2026,Noreste,Posadas,Aglomerado,Pobreza,Personas,168,42.2,12.5
+1S 2026,Noreste,Posadas,Aglomerado,Indigencia,Hogares,9,6.3,31.9
+1S 2026,Noreste,Posadas,Aglomerado,Indigencia,Personas,33,8.2,29.9
+1S 2026,Noroeste,Noroeste,Región,Pobreza,Hogares,205,23.6,4.4
+1S 2026,Noroeste,Noroeste,Región,Pobreza,Personas,908,31.5,5.0
+1S 2026,Noroeste,Noroeste,Región,Indigencia,Hogares,29,3.4,9.3
+1S 2026,Noroeste,Noroeste,Región,Indigencia,Personas,124,4.3,11.4
+1S 2026,Noroeste,Gran Catamarca,Aglomerado,Pobreza,Hogares,22,30.2,9.2
+1S 2026,Noroeste,Gran Catamarca,Aglomerado,Pobreza,Personas,89,37.3,7.1
+1S 2026,Noroeste,Gran Catamarca,Aglomerado,Indigencia,Hogares,5,6.6,15.7
+1S 2026,Noroeste,Gran Catamarca,Aglomerado,Indigencia,Personas,20,8.3,19.3
+1S 2026,Noroeste,Gran Tucumán-Tafí Viejo,Aglomerado,Pobreza,Hogares,62,21.6,6.7
+1S 2026,Noroeste,Gran Tucumán-Tafí Viejo,Aglomerado,Pobreza,Personas,261,27.9,7.3
+1S 2026,Noroeste,Gran Tucumán-Tafí Viejo,Aglomerado,Indigencia,Hogares,11,3.7,16.0
+1S 2026,Noroeste,Gran Tucumán-Tafí Viejo,Aglomerado,Indigencia,Personas,41,4.4,21.2
+1S 2026,Noroeste,Jujuy-Palpalá,Aglomerado,Pobreza,Hogares,24,21.1,12.8
+1S 2026,Noroeste,Jujuy-Palpalá,Aglomerado,Pobreza,Personas,101,27.6,11.4
+1S 2026,Noroeste,Jujuy-Palpalá,Aglomerado,Indigencia,Hogares,2,1.5,29.3
+1S 2026,Noroeste,Jujuy-Palpalá,Aglomerado,Indigencia,Personas,5,1.4,36.0
+1S 2026,Noroeste,La Rioja,Aglomerado,Pobreza,Hogares,20,26.6,9.8
+1S 2026,Noroeste,La Rioja,Aglomerado,Pobreza,Personas,93,38.4,8.6
+1S 2026,Noroeste,La Rioja,Aglomerado,Indigencia,Hogares,2,2.8,30.4
+1S 2026,Noroeste,La Rioja,Aglomerado,Indigencia,Personas,11,4.7,31.8
+1S 2026,Noroeste,Salta,Aglomerado,Pobreza,Hogares,44,22.9,7.1
+1S 2026,Noroeste,Salta,Aglomerado,Pobreza,Personas,202,29.7,6.7
+1S 2026,Noroeste,Salta,Aglomerado,Indigencia,Hogares,7,3.5,21.5
+1S 2026,Noroeste,Salta,Aglomerado,Indigencia,Personas,30,4.4,24.8
+1S 2026,Noroeste,Santiago del Estero-La Banda,Aglomerado,Pobreza,Hogares,33,25.6,17.8
+1S 2026,Noroeste,Santiago del Estero-La Banda,Aglomerado,Pobreza,Personas,163,38.5,19.6
+1S 2026,Noroeste,Santiago del Estero-La Banda,Aglomerado,Indigencia,Hogares,3,2.7,26.5
+1S 2026,Noroeste,Santiago del Estero-La Banda,Aglomerado,Indigencia,Personas,17,3.9,31.1
+1S 2026,Pampeana,Pampeana,Región,Pobreza,Hogares,528,21.9,3.9
+1S 2026,Pampeana,Pampeana,Región,Pobreza,Personas,1959,30.3,4.1
+1S 2026,Pampeana,Pampeana,Región,Indigencia,Hogares,125,5.2,7.5
+1S 2026,Pampeana,Pampeana,Región,Indigencia,Personas,465,7.2,9.1
+1S 2026,Pampeana,Bahía Blanca-Cerri,Aglomerado,Pobreza,Hogares,27,20.5,11.4
+1S 2026,Pampeana,Bahía Blanca-Cerri,Aglomerado,Pobreza,Personas,86,26.6,14.0
+1S 2026,Pampeana,Bahía Blanca-Cerri,Aglomerado,Indigencia,Hogares,6,4.5,26.2
+1S 2026,Pampeana,Bahía Blanca-Cerri,Aglomerado,Indigencia,Personas,20,6.2,29.7
+1S 2026,Pampeana,Concordia,Aglomerado,Pobreza,Hogares,23,43.6,7.2
+1S 2026,Pampeana,Concordia,Aglomerado,Pobreza,Personas,94,56.2,6.1
+1S 2026,Pampeana,Concordia,Aglomerado,Indigencia,Hogares,5,9.7,11.6
+1S 2026,Pampeana,Concordia,Aglomerado,Indigencia,Personas,21,12.7,11.9
+1S 2026,Pampeana,Gran Córdoba,Aglomerado,Pobreza,Hogares,125,21.3,8.1
+1S 2026,Pampeana,Gran Córdoba,Aglomerado,Pobreza,Personas,503,31.1,8.1
+1S 2026,Pampeana,Gran Córdoba,Aglomerado,Indigencia,Hogares,28,4.8,15.8
+1S 2026,Pampeana,Gran Córdoba,Aglomerado,Indigencia,Personas,113,7.0,17.9
+1S 2026,Pampeana,Gran La Plata,Aglomerado,Pobreza,Hogares,102,28.0,11.7
+1S 2026,Pampeana,Gran La Plata,Aglomerado,Pobreza,Personas,359,37.8,13.0
+1S 2026,Pampeana,Gran La Plata,Aglomerado,Indigencia,Hogares,21,5.8,24.2
+1S 2026,Pampeana,Gran La Plata,Aglomerado,Indigencia,Personas,87,9.2,29.3
+1S 2026,Pampeana,Gran Rosario,Aglomerado,Pobreza,Hogares,90,17.4,8.4
+1S 2026,Pampeana,Gran Rosario,Aglomerado,Pobreza,Personas,315,23.1,9.4
+1S 2026,Pampeana,Gran Rosario,Aglomerado,Indigencia,Hogares,26,5.1,16.6
+1S 2026,Pampeana,Gran Rosario,Aglomerado,Indigencia,Personas,84,6.2,20.2
+1S 2026,Pampeana,Gran Paraná,Aglomerado,Pobreza,Hogares,26,25.1,11.2
+1S 2026,Pampeana,Gran Paraná,Aglomerado,Pobreza,Personas,99,34.3,11.2
+1S 2026,Pampeana,Gran Paraná,Aglomerado,Indigencia,Hogares,5,4.7,23.0
+1S 2026,Pampeana,Gran Paraná,Aglomerado,Indigencia,Personas,17,6.0,24.9
+1S 2026,Pampeana,Gran Santa Fe,Aglomerado,Pobreza,Hogares,56,29.0,11.8
+1S 2026,Pampeana,Gran Santa Fe,Aglomerado,Pobreza,Personas,215,38.6,10.8
+1S 2026,Pampeana,Gran Santa Fe,Aglomerado,Indigencia,Hogares,13,6.9,24.4
+1S 2026,Pampeana,Gran Santa Fe,Aglomerado,Indigencia,Personas,54,9.8,26.2
+1S 2026,Pampeana,Mar del Plata,Aglomerado,Pobreza,Hogares,39,14.9,15.3
+1S 2026,Pampeana,Mar del Plata,Aglomerado,Pobreza,Personas,137,20.4,17.7
+1S 2026,Pampeana,Mar del Plata,Aglomerado,Indigencia,Hogares,11,4.3,25.1
+1S 2026,Pampeana,Mar del Plata,Aglomerado,Indigencia,Personas,33,5.0,31.3
+1S 2026,Pampeana,Río Cuarto,Aglomerado,Pobreza,Hogares,11,16.2,12.3
+1S 2026,Pampeana,Río Cuarto,Aglomerado,Pobreza,Personas,44,23.6,11.2
+1S 2026,Pampeana,Río Cuarto,Aglomerado,Indigencia,Hogares,2,2.4,27.7
+1S 2026,Pampeana,Río Cuarto,Aglomerado,Indigencia,Personas,6,3.2,30.1
+1S 2026,Pampeana,Santa Rosa-Toay,Aglomerado,Pobreza,Hogares,9,18.1,13.1
+1S 2026,Pampeana,Santa Rosa-Toay,Aglomerado,Pobreza,Personas,34,25.4,15.5
+1S 2026,Pampeana,Santa Rosa-Toay,Aglomerado,Indigencia,Hogares,2,3.8,24.1
+1S 2026,Pampeana,Santa Rosa-Toay,Aglomerado,Indigencia,Personas,7,4.9,26.4
+1S 2026,Pampeana,San Nicolás-Villa Constitución,Aglomerado,Pobreza,Hogares,18,24.7,10.8
+1S 2026,Pampeana,San Nicolás-Villa Constitución,Aglomerado,Pobreza,Personas,72,35.5,9.3
+1S 2026,Pampeana,San Nicolás-Villa Constitución,Aglomerado,Indigencia,Hogares,5,7.0,16.7
+1S 2026,Pampeana,San Nicolás-Villa Constitución,Aglomerado,Indigencia,Personas,21,10.3,17.9
+1S 2026,Patagonia,Patagonia,Región,Pobreza,Hogares,88,21.0,6.2
+1S 2026,Patagonia,Patagonia,Región,Pobreza,Personas,328,28.4,6.6
+1S 2026,Patagonia,Patagonia,Región,Indigencia,Hogares,15,3.6,12.2
+1S 2026,Patagonia,Patagonia,Región,Indigencia,Personas,48,4.2,14.6
+1S 2026,Patagonia,Comodoro Rivadavia-Rada Tilly,Aglomerado,Pobreza,Hogares,22,25.4,14.6
+1S 2026,Patagonia,Comodoro Rivadavia-Rada Tilly,Aglomerado,Pobreza,Personas,98,37.2,13.6
+1S 2026,Patagonia,Comodoro Rivadavia-Rada Tilly,Aglomerado,Indigencia,Hogares,3,3.2,32.1
+1S 2026,Patagonia,Comodoro Rivadavia-Rada Tilly,Aglomerado,Indigencia,Personas,10,3.7,38.4
+1S 2026,Patagonia,Neuquén-Plottier,Aglomerado,Pobreza,Hogares,19,15.7,14.9
+1S 2026,Patagonia,Neuquén-Plottier,Aglomerado,Pobreza,Personas,65,19.6,16.1
+1S 2026,Patagonia,Neuquén-Plottier,Aglomerado,Indigencia,Hogares,4,2.9,24.2
+1S 2026,Patagonia,Neuquén-Plottier,Aglomerado,Indigencia,Personas,9,2.8,31.6
+1S 2026,Patagonia,Río Gallegos,Aglomerado,Pobreza,Hogares,10,19.3,16.0
+1S 2026,Patagonia,Río Gallegos,Aglomerado,Pobreza,Personas,35,25.6,14.8
+1S 2026,Patagonia,Río Gallegos,Aglomerado,Indigencia,Hogares,1,1.8,47.4
+1S 2026,Patagonia,Río Gallegos,Aglomerado,Indigencia,Personas,4,2.6,49.8
+1S 2026,Patagonia,Ushuaia-Río Grande,Aglomerado,Pobreza,Hogares,13,19.5,13.6
+1S 2026,Patagonia,Ushuaia-Río Grande,Aglomerado,Pobreza,Personas,48,25.9,14.2
+1S 2026,Patagonia,Ushuaia-Río Grande,Aglomerado,Indigencia,Hogares,2,2.6,29.7
+1S 2026,Patagonia,Ushuaia-Río Grande,Aglomerado,Indigencia,Personas,6,3.1,35.3
+1S 2026,Patagonia,Rawson-Trelew,Aglomerado,Pobreza,Hogares,16,26.9,12.8
+1S 2026,Patagonia,Rawson-Trelew,Aglomerado,Pobreza,Personas,54,35.1,14.8
+1S 2026,Patagonia,Rawson-Trelew,Aglomerado,Indigencia,Hogares,5,8.0,22.3
+1S 2026,Patagonia,Rawson-Trelew,Aglomerado,Indigencia,Personas,15,10.0,24.4
+1S 2026,Patagonia,Viedma-Carmen de Patagones,Aglomerado,Pobreza,Hogares,8,23.6,12.5
+1S 2026,Patagonia,Viedma-Carmen de Patagones,Aglomerado,Pobreza,Personas,29,33.2,12.9
+1S 2026,Patagonia,Viedma-Carmen de Patagones,Aglomerado,Indigencia,Hogares,1,3.8,29.6
+1S 2026,Patagonia,Viedma-Carmen de Patagones,Aglomerado,Indigencia,Personas,5,5.2,35.6
+1S 2026,Total,Total aglomerados de 500.000 y más habitantes,Total,Pobreza,Hogares,2017,24.1,3.2
+1S 2026,Total,Total aglomerados de 500.000 y más habitantes,Total,Pobreza,Personas,7815,31.7,3.3
+1S 2026,Total,Total aglomerados de 500.000 y más habitantes,Total,Indigencia,Hogares,480,5.7,7.1
+1S 2026,Total,Total aglomerados de 500.000 y más habitantes,Total,Indigencia,Personas,1891,7.7,8.6
+1S 2026,Total,Total aglomerados de menos de 500.000 habitantes,Total,Pobreza,Hogares,481,25.7,3.0
+1S 2026,Total,Total aglomerados de menos de 500.000 habitantes,Total,Pobreza,Personas,1914,35.0,3.2
+1S 2026,Total,Total aglomerados de menos de 500.000 habitantes,Total,Indigencia,Hogares,95,5.1,6.8
+1S 2026,Total,Total aglomerados de menos de 500.000 habitantes,Total,Indigencia,Personas,358,6.5,7.3
