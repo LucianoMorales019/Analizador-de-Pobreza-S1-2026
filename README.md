@@ -59,12 +59,12 @@ El sistema desplegará una interfaz de consola con las siguientes opciones:
 
 1. **Cargar dataset:**  
    Lee el archivo CSV oficial ubicado en la ruta `data/pobreza_indec_1s2026_aglomerados.csv` empleando la librería `pandas`. Registra la lectura en `analisis.log`.
-2. **Ver resumen general (filas y columnas):**  
-   Muestra el total de registros (168 filas) y el listado de nombres de columnas presentes en el dataset, presentado en formato de tabla con bordes.
+2. **Ver información general:**  
+   Muestra las primeras 5 filas, el nombre y tipo de dato de cada columna y la cantidad de valores vacíos por columna.
 3. **Calcular estadísticas de una columna:**  
-   Solicita el nombre de una columna numérica (ej: `incidencia_pct` o `total_miles`) y calcula automáticamente su promedio, valor mínimo, valor máximo y mediana.
-4. **Filtrar datos por indicador:**  
-   Permite filtrar la información por un indicador específico (ej: `Pobreza` o `Indigencia`) y contabiliza los registros coincidentes, desplegando una muestra de resultados en tabla.
+   Solicita el nombre de una columna numérica (ej: `incidencia_pct` o `total_miles`) y calcula su cantidad de valores, promedio, mínimo, máximo y mediana.
+4. **Filtrar datos:**  
+   El usuario elige una columna de categorías (ej: `region`, `indicador`, `unidad`) y un valor (ej: `Noreste`). Se muestran las filas que coinciden y cuántas son. Cada filtro queda registrado en `analisis.log`.
 5. **Generar y guardar gráficos PNG:**  
    Invoca el módulo `graficos.py` para construir y almacenar dos gráficos estandarizados en la carpeta `graficos/` (`barras_region.png` e `histog_incidencia.png`).
 6. **Salir y guardar resumen en JSON:**  
@@ -96,9 +96,11 @@ Para enriquecer la versión básica del parcial y llevar la experiencia a un est
 El sistema incluye una auditoría en tiempo real implementada mediante el módulo nativo `logging`. Cada acción relevante (carga de dataset, cálculo de estadísticas, generación de gráficos, rankings o captura de errores) se graba automáticamente en el archivo `analisis.log` con el siguiente formato estandarizado:
 
 ```text
-2026-11-09 13:43:00 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
-2026-11-09 13:43:15 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
-2026-11-09 13:43:30 | INFO | Gráfico de barras corregido guardado en: graficos/barras_region.png
+2026-11-11 18:13:15 | INFO | Dataset cargado: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 18:13:16 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 18:13:16 | INFO | Filtro aplicado: region = 'noreste' (20 filas)
+2026-11-11 18:13:16 | INFO | Grafico guardado: graficos/barras_region.png
+2026-11-11 18:13:16 | ERROR | Columna inexistente: precioo
 2026-11-09 13:43:45 | INFO | Ranking Top 10 peores (mayor %) generado para 'Pobreza'.
 2026-11-09 13:43:50 | INFO | Datos exportados correctamente a CSV en: data/top10_peores_pobreza.csv
 ```
@@ -108,17 +110,19 @@ El sistema incluye una auditoría en tiempo real implementada mediante el módul
 ## 📂 Descripción del Dataset
 
 * **Tema:** Pobreza e Indigencia por Aglomerados Urbanos y Regiones en Argentina.
-* **Fuente:** Instituto Nacional de Estadística y Censos (INDEC) / Portal Oficial Datos Argentina.
+* **Fuente:** Instituto Nacional de Estadística y Censos (INDEC), informe técnico [*Incidencia de la pobreza y la indigencia en 31 aglomerados urbanos. Primer semestre de 2026*](https://www.indec.gob.ar/uploads/informesdeprensa/eph_pobreza_09_2670733F4C4D.pdf) (cuadros 4.1 y 4.2), publicado el 24/09/2026. El CSV se armó a partir de esas tablas sin modificar los valores.
 * **Ubicación:** `data/pobreza_indec_1s2026_aglomerados.csv` (168 filas).
 
 ### Columnas principales:
 * `periodo` *(texto)*: Período del informe (ej: "1S 2026").
 * `region` *(categoría)*: Región geográfica ("Noreste", "Cuyo", "Noroeste", "Pampeana", "Patagonia", "Gran Buenos Aires").
-* `area_geografica` *(categoría)*: Nombre del aglomerado urbano específico o total regional.
+* `area_geografica` *(categoría)*: Nombre del aglomerado urbano, de la región o del total.
+* `nivel` *(categoría)*: Nivel de agregación de la fila ("Aglomerado", "Región" o "Total").
 * `indicador` *(categoría)*: Indicador evaluado ("Pobreza" o "Indigencia").
 * `unidad` *(categoría)*: Unidad de análisis ("Hogares" o "Personas").
 * `total_miles` *(numérica)*: Total de población o viviendas expresado en miles.
 * `incidencia_pct` *(numérica)*: Porcentaje de incidencia del indicador.
+* `coef_variacion_pct` *(numérica)*: Coeficiente de variación de la estimación (error de muestreo relativo).
 
 ---
 
@@ -126,16 +130,21 @@ El sistema incluye una auditoría en tiempo real implementada mediante el módul
 
 Las visualizaciones se exportan a la carpeta `graficos/`:
 
-1. **`graficos/barras_region.png`:** Comparativa del porcentaje promedio de pobreza por región geográfica (excluye totales agregados para evitar doble contabilización).
-2. **`graficos/histog_incidencia.png`:** Histograma de frecuencias que representa la distribución del porcentaje de pobreza en personas a través de los aglomerados urbanos del país.
+1. **`graficos/barras_region.png`:** Porcentaje de personas pobres en cada una de las 6 regiones (usa las filas de nivel "Región", que traen el dato oficial de cada región).
+
+![Pobreza por región](graficos/barras_region.png)
+
+2. **`graficos/histog_incidencia.png`:** Histograma con la distribución del porcentaje de pobreza en personas en los 32 aglomerados (filas de nivel "Aglomerado").
+
+![Distribución de la pobreza por aglomerado](graficos/histog_incidencia.png)
 
 ---
 
 ## 🔍 Conclusiones del Análisis de Datos
 
-1. **Disparidad Regional:** La región del Noreste (NEA) presenta la mayor incidencia promedio de pobreza en personas (superando el 40%), en comparación con regiones de menor incidencia promedio como el Gran Buenos Aires (26.7%) o la Patagonia (29.3%).
-2. **Distribución en Aglomerados:** La mayor concentración de aglomerados urbanos en el país registra una tasa de pobreza de personas agrupada principalmente en el intervalo del 33% al 38%.
-3. **Brecha Indigencia vs. Pobreza:** El análisis muestra que las tasas de indigencia en personas se mantienen en torno a valores de un solo dígito (promedio cercano al 7.5%), actuando como el núcleo de extrema vulnerabilidad dentro de la tasa general de pobreza urbana.
+1. **Disparidad Regional:** El Noreste (NEA) es la región con mayor pobreza en personas (41,5%), seguida por Cuyo (36,7%). La Patagonia es la de menor incidencia (28,4%), y el Gran Buenos Aires queda en el medio (32,1%).
+2. **Distribución en Aglomerados:** 19 de los 32 aglomerados tienen entre 29% y 42% de personas pobres. Los extremos son muy distintos: Concordia llega al 56,2% y la Ciudad de Buenos Aires tiene 11,1%, cinco veces menos.
+3. **Brecha Indigencia vs. Pobreza:** En el total de los 31 aglomerados, la indigencia alcanza al 7,5% de las personas y la pobreza al 32,3%: casi 1 de cada 4 personas pobres es además indigente (no cubre ni la canasta alimentaria).
 
 ---
 
@@ -154,8 +163,11 @@ Parcial2/
 ├── analisis.log         # Archivo de registro de eventos y errores (logging)
 ├── data/
 │   ├── pobreza_indec_1s2026_aglomerados.csv  # Dataset oficial en formato CSV
-│   └── top10_peores_pobreza.csv              # Exportación CSV generada por el usuario
-└── graficos/            # Carpeta con las imágenes PNG generadas por el programa
+│   ├── top10_peores_pobreza.csv              # Exportación CSV (mejora)
+│   └── top10_mejores_pobreza.csv             # Exportación CSV (mejora)
+└── graficos/            # Imágenes PNG generadas por el programa
+    ├── barras_region.png
+    └── histog_incidencia.png
 ```
 
 ---

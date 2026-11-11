@@ -13,7 +13,6 @@ __pycache__/
 
 analisis.log
 resumen.json
-graficos/*.png
 
 .DS_Store
 Thumbs.db
