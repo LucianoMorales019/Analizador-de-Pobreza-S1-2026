@@ -11,8 +11,5 @@ __pycache__/
 .vscode/
 .idea/
 
-analisis.log
-resumen.json
-
 .DS_Store
 Thumbs.db

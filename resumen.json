@@ -1,0 +1,42 @@
+{
+    "dataset": "pobreza_indec_1s2026_aglomerados.csv",
+    "filas": 168,
+    "columnas": [
+        "periodo",
+        "region",
+        "area_geografica",
+        "nivel",
+        "indicador",
+        "unidad",
+        "total_miles",
+        "incidencia_pct",
+        "coef_variacion_pct"
+    ],
+    "estadisticas": {
+        "total_miles": {
+            "cantidad": 168,
+            "promedio": 398.65,
+            "minimo": 1.0,
+            "maximo": 9729.0,
+            "mediana": 44.0
+        },
+        "incidencia_pct": {
+            "cantidad": 168,
+            "promedio": 17.15,
+            "minimo": 1.4,
+            "maximo": 56.2,
+            "mediana": 13.45
+        },
+        "coef_variacion_pct": {
+            "cantidad": 168,
+            "promedio": 15.88,
+            "minimo": 2.3,
+            "maximo": 49.8,
+            "mediana": 12.95
+        }
+    },
+    "graficos_generados": [
+        "graficos/barras_region.png",
+        "graficos/histog_incidencia.png"
+    ]
+}

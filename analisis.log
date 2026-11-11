@@ -1,0 +1,140 @@
+2026-11-09 12:46:02 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-09 12:46:35 | INFO | Resumen general del dataset generado.
+2026-11-09 12:47:01 | INFO | Estadísticas calculadas para la columna 'total_miles'.
+2026-11-09 12:47:44 | ERROR | Columna no numérica solicitada: nivel
+2026-11-09 12:48:14 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-09 12:49:47 | INFO | Carpeta creada automáticamente: graficos
+2026-11-09 12:49:49 | INFO | Gráfico de barras guardado con éxito en: graficos/barras_region.png
+2026-11-09 12:49:49 | INFO | Histograma guardado con éxito en: graficos/histog_incidencia.png
+2026-11-09 12:51:25 | INFO | Resumen de sesión exportado exitosamente a resumen.json.
+2026-11-09 12:59:06 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-09 12:59:07 | INFO | Gráfico de barras corregido guardado en: graficos/barras_region.png
+2026-11-09 12:59:08 | INFO | Histograma corregido guardado en: graficos/histog_incidencia.png
+2026-11-09 14:12:06 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-09 14:12:06 | INFO | Resumen general del dataset generado.
+2026-11-09 14:12:06 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-09 14:12:06 | INFO | Ranking Top 10 peores (mayor %) generado para 'Pobreza'.
+2026-11-09 14:12:06 | INFO | Ranking Top 10 mejores (menor %) generado para 'Pobreza'.
+2026-11-09 14:17:09 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-09 14:17:32 | INFO | Ranking Top 10 peores (mayor %) generado para 'Pobreza'.
+2026-11-09 14:17:41 | INFO | Datos exportados correctamente a CSV en: data/top10_peores_pobreza.csv
+2026-11-09 14:17:48 | INFO | Ranking Top 10 mejores (menor %) generado para 'Pobreza'.
+2026-11-09 14:19:42 | INFO | Datos exportados correctamente a CSV en: data/top10_mejores_pobreza.csv
+2026-11-09 14:22:32 | INFO | Programa finalizado por el usuario.
+2026-11-11 14:27:50 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:27:50 | INFO | Resumen general del dataset generado.
+2026-11-11 14:28:16 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:28:16 | INFO | Resumen general del dataset generado.
+2026-11-11 14:28:16 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 14:28:17 | INFO | Gráfico de barras corregido guardado en: graficos/barras_region.png
+2026-11-11 14:28:18 | INFO | Histograma corregido guardado en: graficos/histog_incidencia.png
+2026-11-11 14:28:18 | INFO | Ranking Top 10 peores (mayor %) generado para 'Pobreza'.
+2026-11-11 14:28:18 | INFO | Ranking Top 10 mejores (menor %) generado para 'Pobreza'.
+2026-11-11 14:28:18 | INFO | Programa finalizado por el usuario.
+2026-11-11 14:29:16 | INFO | Ranking Top 0 peores (mayor %) generado para 'Pobreza'.
+2026-11-11 14:29:16 | INFO | Ranking Top -1 peores (mayor %) generado para 'Pobreza'.
+2026-11-11 14:29:16 | ERROR | Error al generar ranking de aglomerados: 'region'
+2026-11-11 14:29:42 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 14:39:15 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:39:15 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:39:15 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:39:16 | INFO | Gráfico de estimaciones regionales guardado en: graficos/barras_region.png
+2026-11-11 14:39:16 | INFO | Histograma descriptivo de aglomerados guardado en: graficos/histog_incidencia.png
+2026-11-11 14:39:16 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 14:39:16 | ERROR | Límite de ranking inválido: -1
+2026-11-11 14:39:16 | ERROR | El análisis requiere un único período explícito.
+2026-11-11 14:40:18 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:40:18 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 14:40:19 | INFO | Gráfico de estimaciones regionales guardado en: graficos/barras_region.png
+2026-11-11 14:40:20 | INFO | Histograma descriptivo de aglomerados guardado en: graficos/histog_incidencia.png
+2026-11-11 14:40:20 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:40:20 | INFO | Datos exportados correctamente a CSV en: data/top10_peores_pobreza.csv
+2026-11-11 14:40:20 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:40:20 | INFO | Datos exportados correctamente a CSV en: data/top10_mejores_pobreza.csv
+2026-11-11 14:40:20 | INFO | Programa finalizado por el usuario.
+2026-11-11 14:42:18 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:42:18 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:42:18 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:42:29 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:42:29 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:43:29 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:43:29 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:43:29 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:43:29 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 14:43:29 | ERROR | Límite de ranking inválido: 0
+2026-11-11 14:43:29 | ERROR | Límite de ranking inválido: -1
+2026-11-11 14:43:29 | ERROR | El análisis requiere un único período explícito.
+2026-11-11 14:43:29 | WARNING | Se excluyeron 1 valores nulos o no numéricos de 'incidencia_pct'.
+2026-11-11 14:43:29 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 14:43:29 | ERROR | Columna no numérica solicitada: incidencia_pct
+2026-11-11 14:43:30 | INFO | Gráfico de estimaciones regionales guardado en: graficos/barras_region.png
+2026-11-11 14:43:31 | INFO | Histograma descriptivo de aglomerados guardado en: graficos/histog_incidencia.png
+2026-11-11 14:44:51 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:44:51 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:44:51 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 14:44:52 | INFO | Gráfico de estimaciones regionales guardado en: graficos/barras_region.png
+2026-11-11 14:44:52 | INFO | Histograma descriptivo de aglomerados guardado en: graficos/histog_incidencia.png
+2026-11-11 14:45:28 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:45:28 | INFO | Resumen general del dataset generado.
+2026-11-11 14:45:28 | INFO | Programa finalizado por el usuario.
+2026-11-11 14:47:07 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 14:47:13 | INFO | Resumen general del dataset generado.
+2026-11-11 14:48:45 | WARNING | Categoría inválida solicitada en nivel: region
+2026-11-11 14:49:31 | ERROR | Columna no numérica solicitada: periodo
+2026-11-11 14:51:22 | ERROR | Columna no numérica solicitada: unidad
+2026-11-11 14:53:54 | INFO | Gráfico de estimaciones regionales guardado en: graficos/barras_region.png
+2026-11-11 14:53:54 | INFO | Histograma descriptivo de aglomerados guardado en: graficos/histog_incidencia.png
+2026-11-11 14:56:14 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 15:03:44 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 15:03:44 | INFO | Comparación de Pobreza en Personas entre el total nacional y 32 aglomerados para 1S 2026.
+2026-11-11 15:03:45 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 15:03:45 | INFO | Resumen general del dataset generado.
+2026-11-11 15:03:45 | INFO | Comparación de Pobreza en Personas entre el total nacional y 32 aglomerados para 1S 2026.
+2026-11-11 15:03:45 | INFO | Gráfico de estimaciones regionales guardado en: graficos/barras_region.png
+2026-11-11 15:03:46 | INFO | Histograma descriptivo de aglomerados guardado en: graficos/histog_incidencia.png
+2026-11-11 15:03:46 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 15:03:46 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 15:03:46 | INFO | Programa finalizado por el usuario.
+2026-11-11 15:03:59 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 15:03:59 | INFO | Comparación de Pobreza en Personas entre el total nacional y 32 aglomerados para 1S 2026.
+2026-11-11 15:03:59 | INFO | Comparación de Pobreza en Hogares entre el total nacional y 32 aglomerados para 1S 2026.
+2026-11-11 15:03:59 | INFO | Comparación de Indigencia en Personas entre el total nacional y 32 aglomerados para 1S 2026.
+2026-11-11 15:03:59 | INFO | Comparación de Indigencia en Hogares entre el total nacional y 32 aglomerados para 1S 2026.
+2026-11-11 15:05:53 | INFO | Dataset cargado correctamente: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 15:05:53 | INFO | Resumen general del dataset generado.
+2026-11-11 15:05:53 | INFO | Comparación de Pobreza en Personas entre el total nacional y 32 aglomerados para 1S 2026.
+2026-11-11 15:05:54 | INFO | Gráfico de estimaciones regionales guardado en: graficos/barras_region.png
+2026-11-11 15:05:54 | INFO | Histograma descriptivo de aglomerados guardado en: graficos/histog_incidencia.png
+2026-11-11 15:05:54 | INFO | Ranking descriptivo de mayores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 15:05:54 | INFO | Ranking descriptivo de menores tasas para Pobreza, personas, 1S 2026: 10 filas.
+2026-11-11 15:05:54 | INFO | Programa finalizado por el usuario.
+2026-11-11 15:26:02 | INFO | Dataset cargado: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 15:26:08 | INFO | Resumen general del dataset generado.
+2026-11-11 15:28:10 | INFO | Estadísticas calculadas para la columna 'coef_variacion_pct'.
+2026-11-11 15:28:29 | INFO | Estadísticas calculadas para la columna 'total_miles'.
+2026-11-11 15:28:45 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 15:29:34 | INFO | Filtro aplicado: area_geografica = 'd' (0 filas)
+2026-11-11 15:29:38 | INFO | Grafico guardado: graficos/barras_region.png
+2026-11-11 15:29:38 | INFO | Grafico guardado: graficos/histog_incidencia.png
+2026-11-11 15:29:57 | INFO | Ranking Top 10 peores (mayor %) generado para 'Pobreza'.
+2026-11-11 15:30:09 | INFO | Datos exportados correctamente a CSV en: data/top10_peores_pobreza.csv
+2026-11-11 15:30:14 | INFO | Ranking Top 10 mejores (menor %) generado para 'Pobreza'.
+2026-11-11 15:30:23 | INFO | Datos exportados correctamente a CSV en: data/top10_mejores_pobreza.csv
+2026-11-11 15:30:28 | INFO | Programa finalizado por el usuario.
+2026-11-11 15:34:00 | INFO | Dataset cargado: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 15:34:02 | INFO | Resumen general del dataset generado.
+2026-11-11 15:48:33 | WARNING | Opción de menú inválida: 8
+2026-11-11 15:48:37 | INFO | Programa finalizado por el usuario.
+2026-11-11 15:49:08 | INFO | Dataset cargado: pobreza_indec_1s2026_aglomerados.csv (168 filas)
+2026-11-11 15:49:10 | INFO | Resumen general del dataset generado.
+2026-11-11 15:49:19 | INFO | Estadísticas calculadas para la columna 'total_miles'.
+2026-11-11 15:49:27 | INFO | Estadísticas calculadas para la columna 'incidencia_pct'.
+2026-11-11 15:49:33 | INFO | Estadísticas calculadas para la columna 'coef_variacion_pct'.
+2026-11-11 15:49:50 | INFO | Filtro aplicado: periodo = '1s 2sd' (0 filas)
+2026-11-11 15:49:55 | INFO | Grafico guardado: graficos/barras_region.png
+2026-11-11 15:49:55 | INFO | Grafico guardado: graficos/histog_incidencia.png
+2026-11-11 15:50:01 | INFO | Ranking Top 10 peores (mayor %) generado para 'Pobreza'.
+2026-11-11 15:50:02 | INFO | Datos exportados correctamente a CSV en: data/top10_peores_pobreza.csv
+2026-11-11 15:50:06 | INFO | Ranking Top 10 mejores (menor %) generado para 'Pobreza'.
+2026-11-11 15:50:08 | INFO | Datos exportados correctamente a CSV en: data/top10_mejores_pobreza.csv
+2026-11-11 15:50:10 | INFO | Programa finalizado por el usuario.
